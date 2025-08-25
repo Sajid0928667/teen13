@@ -1,0 +1,21 @@
+{
+  "name": "Teen13 - Play. Win. Repeat.",
+  "short_name": "Teen13",
+  "description": "Vibrant mini-games with real money.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#FF5B37",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
